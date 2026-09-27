@@ -21,7 +21,7 @@ export default function Footer() {
       <div className="qm-footer-actions">
         <a
           className="qm-reserve-btn"
-          href="https://villagjecaj.com/restaurant-reservations/"
+          href="https://booking.gjecaj.al/reserve?utm_source=villa"
           target="_blank"
           rel="noopener"
         >
