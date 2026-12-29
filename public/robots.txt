@@ -1,2 +1,6 @@
+# Crawling is intentionally allowed so search engines can read the
+# `X-Robots-Tag: noindex` header (set in vercel.json) and drop the
+# already-indexed menu.* pages. Once site:menu.gjecaj.al returns nothing,
+# this can be switched back to `Disallow: /` to block crawling entirely.
 User-agent: *
-Disallow: /
+Disallow:
